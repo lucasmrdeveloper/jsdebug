@@ -19,6 +19,10 @@
     right: 30px;
 }
 
+.editor__restore svg {
+    height: 17px;
+}
+
 .editor hr {
     border-color: #e7e4e436;
 }
