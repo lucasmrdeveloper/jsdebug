@@ -13,20 +13,7 @@
 }
 
 .header__logo {
-    background-color: #000;
-    border-radius: 10px;
-    padding: 10px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-}
-
-.header__logo-image {
-    filter: invert(1);
-}
-
-.header__title-highlight {
-    font-weight: 300;
+    width: 220px;
 }
 
 .header__menu {

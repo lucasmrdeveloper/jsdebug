@@ -22,13 +22,7 @@ const links = [
 const Header = () => (
     <header className="header">
         <NavLink to="/" className="header__brand">
-            <div className="header__logo">
-                <BracesIcon className="header__logo-image" />
-            </div>
-
-            <div className="header__title">
-                <h1>js<span className="header__title-highlight">debug</span>.</h1>
-            </div>
+            <img src="./logo.png" className="header__logo" />
         </NavLink>
 
         <nav>
