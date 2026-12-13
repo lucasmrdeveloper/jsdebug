@@ -1,4 +1,4 @@
-## 💻 jsdebug.
+## 💻 JSDebug
 ![JS Debug](public/jsdebug.png)
 🔗 [Acesse o projeto](https://jsdebug.vercel.app/)
 
