@@ -5,9 +5,9 @@
 <br>
 
 ## 📌 Sobre o Projeto
-Crie mensagens personalizadas para console.log() e deixe o fluxo da sua aplicação mais fácil de acompanhar durante o desenvolvimento.
+Acompanhe o fluxo do seu código usando mensagens estilizadas no console.log().
 
-No jsdebug, você personaliza o texto e a aparência do log, visualiza o resultado em tempo real e copia o código pronto para usar no seu projeto.
+No editor, você personaliza a mensagem e o estilo, vê o resultado em tempo real e copia o código gerado com um clique. Os estilos ajudam a distinguir mensagens que indicam o início de uma operação, uma resposta da API, um evento ou um erro.
 
 <br>
 
